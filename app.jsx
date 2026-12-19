@@ -1,4 +1,4 @@
-// TP 6 | Mouhamedou Yahya Cheikh Med Vall
+// TP 6 | Mouhamedou Yahya Cheikh Med Vall | Ahmedou Bemba
 // React et D3 proviennent du kit du TD 3. Compiler avec esbuild app.jsx --outfile=app.js
 const { useState, useEffect, useContext, createContext } = React;
 const tables =
@@ -182,7 +182,7 @@ function App({ data }) {
           المصدر · مكتبة اقرأ معي، نواكشوط　 ·　<bdi>CC BY 4.0</bdi>　 ·　آخر بيانات الإعارة{" "}
           <bdi>{k.date_donnees}</bdi>
         </span>
-        <bdi>Mouhamedou Yahya Cheikh Med Vall</bdi>
+        <bdi>Mouhamedou Yahya Cheikh Med Vall · Ahmedou Bemba</bdi>
       </footer>
     </ctx.Provider>
   );
